@@ -1,0 +1,663 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Chk_btnModelReg_ModelSelect" xml:space="preserve">
+    <value>Register</value>
+    <comment>ModelRegister(ModelSelect)</comment>
+  </data>
+  <data name="Chk_Cancel_ModelSelect" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Cancel(ModelSelect)</comment>
+  </data>
+  <data name="Chk_Delete_Modelselect" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Delete(ModelSelect)</comment>
+  </data>
+  <data name="FMsg_AutoStart" xml:space="preserve">
+    <value>Auto Mode</value>
+    <comment>Automatically start working!</comment>
+  </data>
+  <data name="IO_Air_Sensor" xml:space="preserve">
+    <value>Air Sensor </value>
+    <comment>Air Sensor Switch</comment>
+  </data>
+  <data name="IO_Barrel_Left_Cylinder_Sensor" xml:space="preserve">
+    <value>Barrel Left Cylinder On/Off</value>
+    <comment>Barrel Left Cylinder On/Off</comment>
+  </data>
+  <data name="IO_Barrel_Right_Cylinder_Sensor" xml:space="preserve">
+    <value>Barrel Right Cylinder On/Off</value>
+    <comment>Barrel Right Cylinder On/Off</comment>
+  </data>
+  <data name="IO_BEEP" xml:space="preserve">
+    <value>Beep On/Off</value>
+    <comment>Beep On/Off</comment>
+  </data>
+  <data name="IO_Bowl_Feeder_Front_Photosensor" xml:space="preserve">
+    <value>Bowl Feeder Front On/Off</value>
+    <comment>Bowl Feeder Front On/Off</comment>
+  </data>
+  <data name="IO_Bowl_Feeder_Real_Photosensor" xml:space="preserve">
+    <value>Bowl Feeder Real On/Off</value>
+    <comment>Bowl Feeder Real On/Off</comment>
+  </data>
+  <data name="IO_Emergency" xml:space="preserve">
+    <value>Emergency Stop</value>
+    <comment>Emergency Stop</comment>
+  </data>
+  <data name="IO_Escapement_Produck1_Sensor" xml:space="preserve">
+    <value>Escapement Produck1 On/Off</value>
+    <comment>Escapement Produck1 On/Off</comment>
+  </data>
+  <data name="IO_Escapement_Produck2_Sensor" xml:space="preserve">
+    <value>Escapement Produck2 On/Off</value>
+    <comment>Escapement Produck2 On/Off</comment>
+  </data>
+  <data name="IO_Escapement_Produck3_Sensor" xml:space="preserve">
+    <value>Escapement Produck3 On/Off</value>
+    <comment>Escapement Produck3 On/Off</comment>
+  </data>
+  <data name="IO_Escapement_Produck4_Sensor" xml:space="preserve">
+    <value>Escapement Produck4 On/Off</value>
+    <comment>Escapement Produck4 On/Off</comment>
+  </data>
+  <data name="IO_Escapement_Produck5_Sensor" xml:space="preserve">
+    <value>Escapement Produck5 On/Off</value>
+    <comment>Escapement Produck5 On/Off</comment>
+  </data>
+  <data name="IO_GREEN_LAMP" xml:space="preserve">
+    <value>Green Lamp On/Off</value>
+    <comment>Green Lamp On/Off</comment>
+  </data>
+  <data name="IO_Home_Switch" xml:space="preserve">
+    <value>Home On/Off</value>
+    <comment>Home On/Off</comment>
+  </data>
+  <data name="IO_Magnetic" xml:space="preserve">
+    <value>Magnetic Switch</value>
+    <comment>Magnetic Switch</comment>
+  </data>
+  <data name="IO_Magnetic1" xml:space="preserve">
+    <value>Magnetic1</value>
+    <comment>Magnetic1</comment>
+  </data>
+  <data name="IO_Magnetic2" xml:space="preserve">
+    <value>Magnetic2 </value>
+    <comment>Magnetic2</comment>
+  </data>
+  <data name="IO_Mian_Pressure_Alarm" xml:space="preserve">
+    <value>Mian Pressure Alarm</value>
+    <comment>Mian Pressure Alarm</comment>
+  </data>
+  <data name="IO_PNP_Down_Sensor" xml:space="preserve">
+    <value>PNP Down On/Off</value>
+    <comment>PNP Down On/Off</comment>
+  </data>
+  <data name="IO_PNP_Produck1_Vacuum_Sensor" xml:space="preserve">
+    <value>PNP Produck1 Vacuum On/Off</value>
+    <comment>PNP Produck1 Vacuum On/Off</comment>
+  </data>
+  <data name="IO_PNP_Produck2_Vacuum_Sensor" xml:space="preserve">
+    <value>PNP Produck2 Vacuum On/Off</value>
+    <comment>PNP Produck2 Vacuum On/Off</comment>
+  </data>
+  <data name="IO_PNP_Produck3_Vacuum_Sensor" xml:space="preserve">
+    <value>PNP Produck3 Vacuum On/Off</value>
+    <comment>PNP Produck3 Vacuum On/Off</comment>
+  </data>
+  <data name="IO_PNP_Produck4_Vacuum_Sensor" xml:space="preserve">
+    <value>PNP Produck4 Vacuum On/Off</value>
+    <comment>PNP Produck4 Vacuum On/Off</comment>
+  </data>
+  <data name="IO_PNP_Produck5_Vacuum_Sensor" xml:space="preserve">
+    <value>PNP Produck5 Vacuum On/Off</value>
+    <comment>PNP Produck5 Vacuum On/Off</comment>
+  </data>
+  <data name="IO_PNP_Up_Sensor" xml:space="preserve">
+    <value>PNP Up On/Off</value>
+    <comment>PNP Up On/Off</comment>
+  </data>
+  <data name="IO_RED_LAMP" xml:space="preserve">
+    <value>Red Lamp On/Off</value>
+    <comment>Red Lamp On/Off</comment>
+  </data>
+  <data name="IO_Reset_Switch" xml:space="preserve">
+    <value>Reset On/Off</value>
+    <comment>Reset On/Off</comment>
+  </data>
+  <data name="IO_Safety_Interlock_Ready" xml:space="preserve">
+    <value>Safety Interlock Ready On/Off</value>
+    <comment>Safety Interlock Ready On/Off</comment>
+  </data>
+  <data name="IO_Safety_Sensor" xml:space="preserve">
+    <value>Safety Sensor</value>
+    <comment>Safety Sensor</comment>
+  </data>
+  <data name="IO_Start_Switch" xml:space="preserve">
+    <value>Strat On/Off</value>
+    <comment>Strat On/Off</comment>
+  </data>
+  <data name="IO_Stop_Switch" xml:space="preserve">
+    <value>Stop On/Off</value>
+    <comment>Stop On/Off</comment>
+  </data>
+  <data name="IO_Tray_Loader1_Sensor" xml:space="preserve">
+    <value>Tray Loader1 On/Off</value>
+    <comment>Tray Loader1 On/Off</comment>
+  </data>
+  <data name="IO_Tray_Loader2_Sensor" xml:space="preserve">
+    <value>Tray Loader2 On/Off</value>
+    <comment>Tray Loader2 On/Off</comment>
+  </data>
+  <data name="IO_Tray_Loader3_Sensor" xml:space="preserve">
+    <value>Tray Loader3 On/Off</value>
+    <comment>Tray Loader3 On/Off</comment>
+  </data>
+  <data name="IO_Tray_Loader4_Sensor" xml:space="preserve">
+    <value>Tray Loader4 On/Off</value>
+    <comment>Tray Loader4 On/Off</comment>
+  </data>
+  <data name="IO_YELLOW_LAMP" xml:space="preserve">
+    <value>Yellow Lamp On/Off</value>
+    <comment>Yellow Lamp On/Off</comment>
+  </data>
+  <data name="lbl_Attach_Delay" xml:space="preserve">
+    <value>Attach Delay :</value>
+    <comment>Attach Delay </comment>
+  </data>
+  <data name="lbl_Attach_Z_PositionSet" xml:space="preserve">
+    <value>Attach Z Position :</value>
+    <comment>Attach Z Position</comment>
+  </data>
+  <data name="lbl_Attach_Z_Speed" xml:space="preserve">
+    <value>Attach Z Speed :</value>
+    <comment>Attach Z Speed</comment>
+  </data>
+  <data name="lbl_Blow_Delay" xml:space="preserve">
+    <value>Blow Delay :</value>
+    <comment>Blow Delay </comment>
+  </data>
+  <data name="lbl_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Cancel</comment>
+  </data>
+  <data name="lbl_Cylinder_Delay" xml:space="preserve">
+    <value>Cylinder Delay :</value>
+    <comment>Cylinder Delay </comment>
+  </data>
+  <data name="lbl_Motion_Delay" xml:space="preserve">
+    <value>Motion Delay :</value>
+    <comment>Motion Delay </comment>
+  </data>
+  <data name="lbl_NGBuffer_X_No" xml:space="preserve">
+    <value>NGBuffer X No :</value>
+    <comment>NGBuffer X No</comment>
+  </data>
+  <data name="lbl_NGBuffer_X_Pitch" xml:space="preserve">
+    <value>NGBuffer X Pitch :</value>
+    <comment>NGBuffer X Pitch</comment>
+  </data>
+  <data name="lbl_NGBuffer_Y_No" xml:space="preserve">
+    <value>NGBuffer Y No :</value>
+    <comment>NGBuffer Y No</comment>
+  </data>
+  <data name="lbl_NGBuffer_Y_Pitch" xml:space="preserve">
+    <value>NGBuffer Y Pitch :</value>
+    <comment>NGBuffer Y Pitch</comment>
+  </data>
+  <data name="lbl_OK" xml:space="preserve">
+    <value>OK</value>
+    <comment>OK</comment>
+  </data>
+  <data name="lbl_Pickup_Count" xml:space="preserve">
+    <value>Pickup Count : </value>
+    <comment>Pickup Count </comment>
+  </data>
+  <data name="lbl_Pickup_Z_PositionSet" xml:space="preserve">
+    <value>Pickup Z Position :</value>
+    <comment>Pickup Z Position</comment>
+  </data>
+  <data name="lbl_Pickup_Z_Speed" xml:space="preserve">
+    <value>Pickup Z Speed :</value>
+    <comment>Pickup Z Speed</comment>
+  </data>
+  <data name="lbl_Save" xml:space="preserve">
+    <value>Save</value>
+    <comment>Save</comment>
+  </data>
+  <data name="lbl_Start_X_PositionSet" xml:space="preserve">
+    <value>Start X Position :</value>
+    <comment>Start X Position</comment>
+  </data>
+  <data name="lbl_Start_Y_PositionSet" xml:space="preserve">
+    <value>Start Y Position :</value>
+    <comment>Start Y Position</comment>
+  </data>
+  <data name="lbl_Start_Z_PositionSet" xml:space="preserve">
+    <value>Start Z Position :</value>
+    <comment>Start Z Position</comment>
+  </data>
+  <data name="lbl_Tray_Height_No" xml:space="preserve">
+    <value>Tray Y No :</value>
+    <comment>Tray Y No</comment>
+  </data>
+  <data name="lbl_Tray_Height_Pitch" xml:space="preserve">
+    <value>Tray Y Pitch :</value>
+    <comment>Tray Y Pitch</comment>
+  </data>
+  <data name="lbl_Tray_Width_No" xml:space="preserve">
+    <value>Tray X No :</value>
+    <comment>Tray X No</comment>
+  </data>
+  <data name="lbl_Tray_Width_Pitch" xml:space="preserve">
+    <value>Tray X Pitch :</value>
+    <comment>Tray X Pitch</comment>
+  </data>
+  <data name="lbl_UnLoading_LoadY" xml:space="preserve">
+    <value>Unloading LY Position :</value>
+    <comment>Unloading LY Position</comment>
+  </data>
+  <data name="lbl_UnLoading_NGY" xml:space="preserve">
+    <value>Unloading NG Y Position :</value>
+    <comment>Unloading NG Y Position</comment>
+  </data>
+  <data name="lbl_UnLoading_UnloadY" xml:space="preserve">
+    <value>Unloading ULY Position :</value>
+    <comment>Unloading ULY Position</comment>
+  </data>
+  <data name="lbl_Up_Sensor_Delay" xml:space="preserve">
+    <value>Up Sensor Delay :</value>
+    <comment>Up Sensor Delay </comment>
+  </data>
+  <data name="lbl_Up_Vaccum_Delay" xml:space="preserve">
+    <value>Up Vaccum Delay :</value>
+    <comment>Up Vaccum Delay </comment>
+  </data>
+  <data name="lbl_Wait_Main_Z" xml:space="preserve">
+    <value>Wait Main Z Position :</value>
+    <comment>Wait Main Z Position</comment>
+  </data>
+  <data name="Msg_Apply" xml:space="preserve">
+    <value>Would you like to save?</value>
+    <comment>Would you like to save?</comment>
+  </data>
+  <data name="Msg_Attach_Z_Pos_Fail" xml:space="preserve">
+    <value>Failed to move the position of Attach Z!</value>
+    <comment>Failed to move the position of Attach Z!</comment>
+  </data>
+  <data name="Msg_Automatic_Running" xml:space="preserve">
+    <value>Automatic running!</value>
+    <comment>Automatic running!</comment>
+  </data>
+  <data name="Msg_Auto_Stop" xml:space="preserve">
+    <value>Auto Stop!</value>
+    <comment>Auto Stop!</comment>
+  </data>
+  <data name="Msg_Axis_Error_Motion" xml:space="preserve">
+    <value>-Axis Error occurred! Please check the status of the motion!</value>
+    <comment>-Axis Error occurred! Please check the status of the motion!</comment>
+  </data>
+  <data name="Msg_axis_position_Limit_Sensor" xml:space="preserve">
+    <value> -axis Limit Sensor is in contact. Please check</value>
+    <comment> -axis Limit Sensor is in contact. Please check</comment>
+  </data>
+  <data name="Msg_Changed_Password" xml:space="preserve">
+    <value>Your password has been changed.</value>
+    <comment>Your password has been changed.</comment>
+  </data>
+  <data name="Msg_Change_Password" xml:space="preserve">
+    <value>Would you like to change your password?</value>
+    <comment>Would you like to change your password?</comment>
+  </data>
+  <data name="Msg_China" xml:space="preserve">
+    <value>Do you want to China?</value>
+    <comment>Do you want to China?</comment>
+  </data>
+  <data name="Msg_Delete" xml:space="preserve">
+    <value>Would you like to delete?</value>
+    <comment>Would you like to delete?</comment>
+  </data>
+  <data name="Msg_Deleted_Model" xml:space="preserve">
+    <value>model has been deleted!</value>
+    <comment>model has been deleted!</comment>
+  </data>
+  <data name="Msg_Delete_Model" xml:space="preserve">
+    <value>Do you want to delete a model?</value>
+    <comment>Do you want to delete a model?</comment>
+  </data>
+  <data name="Msg_End_Program" xml:space="preserve">
+    <value>The end of the program!</value>
+    <comment>The end of the program!</comment>
+  </data>
+  <data name="Msg_English" xml:space="preserve">
+    <value>Do you want to English?</value>
+    <comment>Do you want to English?</comment>
+  </data>
+  <data name="Msg_Enter_Model_Name" xml:space="preserve">
+    <value>Please enter the name of the model!</value>
+    <comment>Please enter the name of the model!</comment>
+  </data>
+  <data name="Msg_Failed_All_Vacuum_Sensor" xml:space="preserve">
+    <value>Feiled All Vacuum Sensor!</value>
+    <comment>Feiled All Vacuum Sensor!</comment>
+  </data>
+  <data name="Msg_Failed_Attach_Wait_Z_Pos_Move" xml:space="preserve">
+    <value>Failed Attach wait Z-axis postion move!</value>
+    <comment>Failed Attach wait Z-axis postion move!</comment>
+  </data>
+  <data name="Msg_Failed_Attach_Z_Pos_Move" xml:space="preserve">
+    <value>Failed Attach Z-axis position move!</value>
+    <comment>Failed Attach Z-axis position move!</comment>
+  </data>
+  <data name="Msg_Failed_Cylinder_Down" xml:space="preserve">
+    <value>Feiled Cylinder Down!</value>
+    <comment>Failed Cylinder Down!</comment>
+  </data>
+  <data name="Msg_Failed_Cylinder_Up" xml:space="preserve">
+    <value>Feiled Cylinder Up!</value>
+    <comment>Failed Cylinder Up!</comment>
+  </data>
+  <data name="Msg_Failed_Left_Tray_Pickup_Pos_Move" xml:space="preserve">
+    <value>Failed Left Tray  Pickup Position Move!</value>
+    <comment>Failed Left Tray Pickup Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_Left_Tray_Unload_Pos_Move" xml:space="preserve">
+    <value>Failed Left Tray Unload Position Move!</value>
+    <comment>Failed Left Tray Unload Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_Match_Password" xml:space="preserve">
+    <value>Password does not match!</value>
+    <comment>Password does not match!</comment>
+  </data>
+  <data name="Msg_Failed_NG_Buffer_Tray_Pickup_Pos_Move" xml:space="preserve">
+    <value>Failed NG Buffer Tray  Pickup Position Move!</value>
+    <comment>Failed NG Buffer Tray Pickup Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_NG_Tray_Pickup_Pos_Move" xml:space="preserve">
+    <value>Failed NG Tray  Pickup Position Move!</value>
+    <comment>Failed NG Tray Pickup Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_NG_Tray_Unload_Pos_Move" xml:space="preserve">
+    <value>Failed NG Tray Unload Position Move!</value>
+    <comment>Failed NG Tray Unload Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_Origin" xml:space="preserve">
+    <value>Failed to find the origin!</value>
+    <comment>Failed to find the origin!</comment>
+  </data>
+  <data name="Msg_Failed_Pickup_Origin_Z_Pos_Move" xml:space="preserve">
+    <value>Failed Pickup origin Z-axis postion move!</value>
+    <comment>Failed Pickup origin Z-axis postion move!</comment>
+  </data>
+  <data name="Msg_Failed_Pickup_Wait_Z_Pos_Move" xml:space="preserve">
+    <value>Failed Pickup wait Z-axis postion move!</value>
+    <comment>Failed Pickup wait Z-axis postion move!</comment>
+  </data>
+  <data name="Msg_Failed_Pickup_Z_Pos_Move" xml:space="preserve">
+    <value>Failed Pickup Z-axis position move!</value>
+    <comment>Failed Pickup Z-axis position move!</comment>
+  </data>
+  <data name="Msg_Failed_Right_Tray_Attaching" xml:space="preserve">
+    <value>Failed Right Tray Attaching!</value>
+    <comment>Failed Right Tray Attaching!</comment>
+  </data>
+  <data name="Msg_Failed_Right_Tray_Pickup_Pos_Move" xml:space="preserve">
+    <value>Failed Right Tray  Pickup Position Move!</value>
+    <comment>Failed Right Tray Pickup Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_Right_Tray_Pos" xml:space="preserve">
+    <value>Failed Right Tray Position Move!</value>
+    <comment>Failed Right Tray Position Move!</comment>
+  </data>
+  <data name="Msg_Failed_Right_Tray_Unload_Pos_Move" xml:space="preserve">
+    <value>Failed Right Tray Unload Position Move!</value>
+    <comment>Failed Right Tray Unload Position Move!</comment>
+  </data>
+  <data name="Msg_Jog_Origin" xml:space="preserve">
+    <value>Would you like to find the origin?</value>
+    <comment>Would you like to find the origin?</comment>
+  </data>
+  <data name="Msg_Korean" xml:space="preserve">
+    <value>Do you want to Korean?</value>
+    <comment>Do you want to Korean?</comment>
+  </data>
+  <data name="Msg_Limit_axis_position_check_data_set" xml:space="preserve">
+    <value> -axis position is beyond the scope Please check the data set!</value>
+    <comment> -axis position is beyond the scope Please check the data set!</comment>
+  </data>
+  <data name="Msg_Logout" xml:space="preserve">
+    <value>Do you want to log out?</value>
+    <comment>Do you want to log out?</comment>
+  </data>
+  <data name="Msg_Max_DispensingCountover" xml:space="preserve">
+    <value>Max dispensing count over!</value>
+    <comment>Max dispensing count over!</comment>
+  </data>
+  <data name="Msg_Non_Existent_Select_Model_Name" xml:space="preserve">
+    <value>Select non-existent model name!</value>
+    <comment>Select non-existent model name!</comment>
+  </data>
+  <data name="Msg_No_Permission" xml:space="preserve">
+    <value>You do no have permission!</value>
+    <comment>You do no have permission!</comment>
+  </data>
+  <data name="Msg_Occur_Error_Motion" xml:space="preserve">
+    <value>Occured motion error!</value>
+    <comment>Occured motion error!</comment>
+  </data>
+  <data name="Msg_Pickup_Z_Pos_Fail" xml:space="preserve">
+    <value>Failed to move the position of Pickup Z!</value>
+    <comment>Failed to move the position of Pickup Z!</comment>
+  </data>
+  <data name="Msg_Please_Enter_Password" xml:space="preserve">
+    <value>Please_enter your password!</value>
+    <comment>Please_enter your password!</comment>
+  </data>
+  <data name="Msg_Please_Search_Home" xml:space="preserve">
+    <value>Please, Home search!</value>
+    <comment>Please, Home search!</comment>
+  </data>
+  <data name="Msg_Press_Emergency_Button" xml:space="preserve">
+    <value>Press the emergency button!</value>
+    <comment>Press the emergency button!</comment>
+  </data>
+  <data name="Msg_quit" xml:space="preserve">
+    <value>Are you sure you want to quit?</value>
+    <comment>Are you sure you want to quit?</comment>
+  </data>
+  <data name="Msg_Register_Model_Name" xml:space="preserve">
+    <value>Would you like to register a model?</value>
+    <comment>Would you like to register a model?</comment>
+  </data>
+  <data name="Msg_Same_Model_Name" xml:space="preserve">
+    <value>There are models of the same name!</value>
+    <comment>There are models of the same name!</comment>
+  </data>
+  <data name="Msg_Save" xml:space="preserve">
+    <value>Would you like to save?</value>
+    <comment>Would you like to save?</comment>
+  </data>
+  <data name="Msg_Searching_Home" xml:space="preserve">
+    <value>Home is searching!</value>
+    <comment>Home is searching!</comment>
+  </data>
+  <data name="Msg_Select_Model" xml:space="preserve">
+    <value>Please select the model!</value>
+    <comment>Please select the model!</comment>
+  </data>
+  <data name="Msg_Select_Model_Ok" xml:space="preserve">
+    <value>Select the model!</value>
+  </data>
+  <data name="Msg_Select_Speed" xml:space="preserve">
+    <value>Please select to speed!</value>
+    <comment>Please select to speed!</comment>
+  </data>
+  <data name="Msg_Source_Number_Range" xml:space="preserve">
+    <value>Range exceeds the number of Source allowed work!</value>
+    <comment>Range exceeds the number of target allowed work!</comment>
+  </data>
+  <data name="Msg_Source_Tray_Pos_Fail" xml:space="preserve">
+    <value>Failed to move the position of Source Tray!</value>
+    <comment>Failed to move the position of Source Tray!</comment>
+  </data>
+  <data name="Msg_Starting_Home" xml:space="preserve">
+    <value>Starting home!</value>
+    <comment>Starting home!</comment>
+  </data>
+  <data name="Msg_Start_Program" xml:space="preserve">
+    <value>The start of the program!</value>
+    <comment>The start of the program!</comment>
+  </data>
+  <data name="Msg_Start_Search_Home" xml:space="preserve">
+    <value>Start searching home!</value>
+    <comment>Start searching home!</comment>
+  </data>
+  <data name="Msg_Success_Origin" xml:space="preserve">
+    <value>Success to find the origin!</value>
+    <comment>Success to find the origin!</comment>
+  </data>
+  <data name="Msg_Success_Search_Home" xml:space="preserve">
+    <value>Success searching home!</value>
+    <comment>Success searching home!</comment>
+  </data>
+  <data name="Msg_Target_Pos_Fail" xml:space="preserve">
+    <value>Failed to move the position of Target Tray!</value>
+    <comment>Failed to move the position of Target Tray!</comment>
+  </data>
+  <data name="Msg_Wait_Pos_Fail" xml:space="preserve">
+    <value>Failed Wait Position Move!</value>
+    <comment>Failed Wait Position Move!</comment>
+  </data>
+  <data name="Msg_Wait_Z_Pos_Fail" xml:space="preserve">
+    <value>Failed to move the position of Wait Z!</value>
+    <comment>Failed to move the position of Wait Z!</comment>
+  </data>
+  <data name="Msg_Want_Home_Running" xml:space="preserve">
+    <value>Do you want to search home?</value>
+    <comment>Do you want to search home?</comment>
+  </data>
+  <data name="Msg_Want_Select_Model" xml:space="preserve">
+    <value>Do you want to select a model?</value>
+    <comment>Do you want to select a model?</comment>
+  </data>
+  <data name="Msg_Working_Model" xml:space="preserve">
+    <value>This is the model you are working on!</value>
+    <comment>This is the model you are working on!</comment>
+  </data>
+</root>

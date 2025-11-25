@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="ks_c_5601-1987"?>
+<DiagramPage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ModelingObject>
+    <Order_Index>2</Order_Index>
+    <DisplayName>LP2</DisplayName>
+    <Name>LoadPort</Name>
+    <InitName>LP</InitName>
+    <NameIndex>2</NameIndex>
+    <ObjectType>LoadPort</ObjectType>
+    <ImageIndex>0</ImageIndex>
+    <Col>0</Col>
+    <Row>0</Row>
+    <Capacity>25</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>1</Order_Index>
+    <DisplayName>LP1</DisplayName>
+    <Name>LoadPort</Name>
+    <InitName>LP</InitName>
+    <NameIndex>1</NameIndex>
+    <ObjectType>LoadPort</ObjectType>
+    <ImageIndex>0</ImageIndex>
+    <Col>1</Col>
+    <Row>0</Row>
+    <Capacity>25</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>3</Order_Index>
+    <DisplayName>SUBLOC1</DisplayName>
+    <Name>Substrate</Name>
+    <InitName>SUBLOC</InitName>
+    <NameIndex>1</NameIndex>
+    <ObjectType>Substrate</ObjectType>
+    <ImageIndex>6</ImageIndex>
+    <Col>0</Col>
+    <Row>6</Row>
+    <Capacity>0</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>4</Order_Index>
+    <DisplayName>SUBLOC2</DisplayName>
+    <Name>Substrate</Name>
+    <InitName>SUBLOC</InitName>
+    <NameIndex>2</NameIndex>
+    <ObjectType>Substrate</ObjectType>
+    <ImageIndex>6</ImageIndex>
+    <Col>1</Col>
+    <Row>6</Row>
+    <Capacity>0</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>5</Order_Index>
+    <DisplayName>SUBLOC3</DisplayName>
+    <Name>Substrate</Name>
+    <InitName>SUBLOC</InitName>
+    <NameIndex>3</NameIndex>
+    <ObjectType>Substrate</ObjectType>
+    <ImageIndex>6</ImageIndex>
+    <Col>2</Col>
+    <Row>6</Row>
+    <Capacity>0</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>6</Order_Index>
+    <DisplayName>SUBLOC4</DisplayName>
+    <Name>Substrate</Name>
+    <InitName>SUBLOC</InitName>
+    <NameIndex>4</NameIndex>
+    <ObjectType>Substrate</ObjectType>
+    <ImageIndex>6</ImageIndex>
+    <Col>3</Col>
+    <Row>6</Row>
+    <Capacity>0</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>7</Order_Index>
+    <DisplayName>SUBLOC5</DisplayName>
+    <Name>Substrate</Name>
+    <InitName>SUBLOC</InitName>
+    <NameIndex>5</NameIndex>
+    <ObjectType>Substrate</ObjectType>
+    <ImageIndex>6</ImageIndex>
+    <Col>4</Col>
+    <Row>6</Row>
+    <Capacity>0</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+  <ModelingObject>
+    <Order_Index>8</Order_Index>
+    <DisplayName>SUBLOC6</DisplayName>
+    <Name>Substrate</Name>
+    <InitName>SUBLOC</InitName>
+    <NameIndex>6</NameIndex>
+    <ObjectType>Substrate</ObjectType>
+    <ImageIndex>6</ImageIndex>
+    <Col>5</Col>
+    <Row>6</Row>
+    <Capacity>0</Capacity>
+    <DisableEvent>false</DisableEvent>
+    <SlotCount>0</SlotCount>
+    <Description />
+    <PartID />
+    <PartOrder_Index>0</PartOrder_Index>
+    <PartType />
+    <CarrierType />
+  </ModelingObject>
+</DiagramPage>

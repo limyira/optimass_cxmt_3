@@ -1,0 +1,663 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BBC47D9D-ABC9-4D84-AB21-AF66AE0F36DB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>uMass_ST</RootNamespace>
+    <AssemblyName>uMass_ST</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>게시\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;SIM</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;FOOTHILL</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Optimize>false</Optimize>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>uMass_ST.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Arction.LightningChartUltimate, Version=6.0.5.4001, Culture=neutral, PublicKeyToken=72f55fbd6901f0e5, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Arction.LightningChartUltimate.dll</HintPath>
+    </Reference>
+    <Reference Include="Buoyancy, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Buoyancy.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.ADOX, Version=2.8.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Debug\Interop.ADOX.dll</HintPath>
+    </Reference>
+    <Reference Include="MeSoft.Core, Version=1.13.2.45, Culture=neutral, PublicKeyToken=9cd7e28f25af7ad4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\MeSoft.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="MeSoft.MeCom.Core, Version=1.49.2.114, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\MeSoft.MeCom.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="MeSoft.MeCom.PhyWrapper, Version=1.49.2.114, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\MeSoft.MeCom.PhyWrapper.dll</HintPath>
+    </Reference>
+    <Reference Include="MeSoft.MeCom.TEC, Version=1.49.2.114, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\MeSoft.MeCom.TEC.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Debug\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="NationalInstruments.Common, Version=19.0.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\NationalInstruments.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="NationalInstruments.DAQmx, Version=19.6.45.1, Culture=neutral, PublicKeyToken=4febd62461bf11a4, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\NationalInstruments.DAQmx.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenHardwareMonitorLib, Version=0.9.6.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\OpenHardwareMonitorLib.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Telerik.WinControls, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.GridView, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.GridView.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.Themes.Breeze, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.Themes.Breeze.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.Themes.Office2007Black, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.Themes.Office2007Black.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.Themes.Office2010Black, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.Themes.Office2010Black.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.Themes.VisualStudio2012Dark, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.Themes.VisualStudio2012Dark.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.UI, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\Telerik.WinControls.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="TelerikCommon, Version=2013.1.321.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>90_DLLs\TelerikCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="XGem300Pro_Net40_01_32, Version=3.2.1.22, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\Linkgenesis\XGem300Pro v3.x\SE\Bin\XGem300Pro_Net40_01_32.dll</HintPath>
+    </Reference>
+    <Reference Include="XGemPro_Net40_02_32, Version=3.4.1.7, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\XGemPro_Net40_02_32.dll</HintPath>
+    </Reference>
+    <Reference Include="XSecsMsg_C40_01_32, Version=1.0.6051.32488, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\XSecsMsg_C40_01_32.dll</HintPath>
+    </Reference>
+    <Reference Include="XSmNet_C40_01_32, Version=1.0.5105.32758, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\XSmNet_C40_01_32.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="01_FORMS\01_MAIN\01_FORM_MAIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\01_FORM_MAIN.Designer.cs">
+      <DependentUpon>01_FORM_MAIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\02_FORM_JOBS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\02_FORM_JOBS.designer.cs">
+      <DependentUpon>02_FORM_JOBS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\06_FORM_SETUP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\06_FORM_SETUP.Designer.cs">
+      <DependentUpon>06_FORM_SETUP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\08_FORM_LOG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\08_FORM_LOG.Designer.cs">
+      <DependentUpon>08_FORM_LOG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\07_FORM_SERVICE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\07_FORM_SERVICE.Designer.cs">
+      <DependentUpon>07_FORM_SERVICE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\05_FORM_MANUAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\05_FORM_MANUAL.Designer.cs">
+      <DependentUpon>05_FORM_MANUAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\03_FORM_RECIPE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\03_FORM_RECIPE.Designer.cs">
+      <DependentUpon>03_FORM_RECIPE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\01_INIT FORMS\02_FORM_RECOVERY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\01_INIT FORMS\02_FORM_RECOVERY.designer.cs">
+      <DependentUpon>02_FORM_RECOVERY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\02_JOBS_SUB\02_FORM_JOBS_MEASURE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\02_JOBS_SUB\02_FORM_JOBS_MEASURE.Designer.cs">
+      <DependentUpon>02_FORM_JOBS_MEASURE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\02_JOBS_SUB\03_FORM_JOBS_SYSTEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\02_JOBS_SUB\03_FORM_JOBS_SYSTEM.Designer.cs">
+      <DependentUpon>03_FORM_JOBS_SYSTEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\02_JOBS_SUB\01_FORM_JOBS_MAIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\02_JOBS_SUB\01_FORM_JOBS_MAIN.Designer.cs">
+      <DependentUpon>01_FORM_JOBS_MAIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\03_RECIPE_SUB\02_FORM_RECIPE_AUTO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\03_RECIPE_SUB\02_FORM_RECIPE_AUTO.Designer.cs">
+      <DependentUpon>02_FORM_RECIPE_AUTO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\03_RECIPE_SUB\01_FORM_RECIPE_OTHER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\03_RECIPE_SUB\01_FORM_RECIPE_OTHER.Designer.cs">
+      <DependentUpon>01_FORM_RECIPE_OTHER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\04_SETUP_SUB\03_FORM_SETUP_GEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\04_SETUP_SUB\03_FORM_SETUP_GEM.Designer.cs">
+      <DependentUpon>03_FORM_SETUP_GEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\04_SETUP_SUB\02_FORM_SETUP_CONNECT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\04_SETUP_SUB\02_FORM_SETUP_CONNECT.Designer.cs">
+      <DependentUpon>02_FORM_SETUP_CONNECT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\04_SETUP_SUB\01_FORM_SETUP_SETTING.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\04_SETUP_SUB\01_FORM_SETUP_SETTING.Designer.cs">
+      <DependentUpon>01_FORM_SETUP_SETTING.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\10_JOBS_MAIN_SUB\02_FORM_MEASURE_STATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\10_JOBS_MAIN_SUB\02_FORM_MEASURE_STATE.designer.cs">
+      <DependentUpon>02_FORM_MEASURE_STATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\10_JOBS_MAIN_SUB\01_FORM_MACHINE_STATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\10_JOBS_MAIN_SUB\01_FORM_MACHINE_STATE.designer.cs">
+      <DependentUpon>01_FORM_MACHINE_STATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\05_SERVICE_SUB\02_FORM_SERVICE_IO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\05_SERVICE_SUB\02_FORM_SERVICE_IO.designer.cs">
+      <DependentUpon>02_FORM_SERVICE_IO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\11_MANUAL_SUB\01_FORM_MANUAL_MACHINE_STATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\11_MANUAL_SUB\01_FORM_MANUAL_MACHINE_STATE.designer.cs">
+      <DependentUpon>01_FORM_MANUAL_MACHINE_STATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\11_MANUAL_SUB\02_FORM_MANUAL_MEASURE_STATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\11_MANUAL_SUB\02_FORM_MANUAL_MEASURE_STATE.designer.cs">
+      <DependentUpon>02_FORM_MANUAL_MEASURE_STATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\05_GEM_MESSAGE_BOX.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\05_GEM_MESSAGE_BOX.designer.cs">
+      <DependentUpon>05_GEM_MESSAGE_BOX.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\04_INPUT_WAFER_DATA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\04_INPUT_WAFER_DATA.designer.cs">
+      <DependentUpon>04_INPUT_WAFER_DATA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\03_INPUT_VALUE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\03_INPUT_VALUE.designer.cs">
+      <DependentUpon>03_INPUT_VALUE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\02_GRAPH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\02_GRAPH.designer.cs">
+      <DependentUpon>02_GRAPH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\06_CHECK_WAFER_REPEAT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\06_CHECK_WAFER_REPEAT.designer.cs">
+      <DependentUpon>06_CHECK_WAFER_REPEAT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\10_LOGIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\10_LOGIN.designer.cs">
+      <DependentUpon>10_LOGIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\05_SERVICE_SUB\01_FORM_SERVICE_MOTION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\05_SERVICE_SUB\01_FORM_SERVICE_MOTION.designer.cs">
+      <DependentUpon>01_FORM_SERVICE_MOTION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\01_MESSAGE_BOX.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\03_POPUP\01_MESSAGE_BOX.designer.cs">
+      <DependentUpon>01_MESSAGE_BOX.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\12_SERVICE_MOTION_SERVO\01_FORM_SERVO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\12_SERVICE_MOTION_SERVO\01_FORM_SERVO.designer.cs">
+      <DependentUpon>01_FORM_SERVO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\04_FORM_DATA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\01_MAIN\04_FORM_DATA.designer.cs">
+      <DependentUpon>04_FORM_DATA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\01_INIT FORMS\01_FORM_INIT_MACHINE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01_FORMS\02_SUB\01_INIT FORMS\01_FORM_INIT_MACHINE.designer.cs">
+      <DependentUpon>01_FORM_INIT_MACHINE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="02_PROCESSES\01_Main\ArmSequence.cs" />
+    <Compile Include="02_PROCESSES\01_Main\LoadPortSequence.cs" />
+    <Compile Include="02_PROCESSES\01_Main\MeasureSequence.cs" />
+    <Compile Include="02_PROCESSES\02_InitMachine\ProcRecovery.cs" />
+    <Compile Include="02_PROCESSES\03_Device\DeviceDefines.cs" />
+    <Compile Include="02_PROCESSES\03_Device\ProcDevice.cs" />
+    <Compile Include="02_PROCESSES\02_InitMachine\ProcInitMachine.cs" />
+    <Compile Include="02_PROCESSES\04_Recipe\ModelRecipe.cs" />
+    <Compile Include="02_PROCESSES\05_Setup\ProcSetup.cs" />
+    <Compile Include="02_PROCESSES\01_Main\ProcMain.cs" />
+    <Compile Include="02_PROCESSES\04_Recipe\ProcRecipe.cs" />
+    <Compile Include="02_PROCESSES\01_Main\ProcJobs.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXT.cs" />
+    <Compile Include="03_LIBRARIES\02_DIO\DIODefines.cs" />
+    <Compile Include="03_LIBRARIES\02_DIO\CDIOMap.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXA.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXC.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXD.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXDev.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXHD.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXHS.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXL.cs" />
+    <Compile Include="03_LIBRARIES\01_Ajin\AXM.cs" />
+    <Compile Include="03_LIBRARIES\03_Motion\CMotion.cs" />
+    <Compile Include="03_LIBRARIES\03_Motion\MotionDefines.cs" />
+    <Compile Include="03_LIBRARIES\04_HirataLoadPort\CHirataLoadPort.cs" />
+    <Compile Include="03_LIBRARIES\04_HirataLoadPort\HirataLoadPortDefines.cs" />
+    <Compile Include="03_LIBRARIES\06_Loadcell\CMWC215.cs" />
+    <Compile Include="03_LIBRARIES\07_NiAnalogread\CNiAnalogRead.cs" />
+    <Compile Include="03_LIBRARIES\09_IRTemperature\CIRTemperature.cs" />
+    <Compile Include="03_LIBRARIES\10_Wbs1Peltier\CWbs1Peltier.cs" />
+    <Compile Include="03_LIBRARIES\12_O2Sensor\CO2Sensor.cs" />
+    <Compile Include="03_LIBRARIES\13_LpmN2\CLpmN2.cs" />
+    <Compile Include="03_LIBRARIES\13_LpmN2\LpmN2Defines.cs" />
+    <Compile Include="03_LIBRARIES\14_Gem\C_XComPro300.cs" />
+    <Compile Include="03_LIBRARIES\14_Gem\SEQTrace.cs" />
+    <Compile Include="03_LIBRARIES\20_Graph\LineChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="03_LIBRARIES\20_Graph\LineChart.designer.cs">
+      <DependentUpon>LineChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_LIBRARIES\20_Graph\RealChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="03_LIBRARIES\20_Graph\RealChart.designer.cs">
+      <DependentUpon>RealChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_LIBRARIES\21_Digital\SevenSegment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="03_LIBRARIES\21_Digital\SevenSegment.designer.cs">
+      <DependentUpon>SevenSegment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_LIBRARIES\21_Digital\SevenSegmentArray.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="03_LIBRARIES\21_Digital\SevenSegmentArray.designer.cs">
+      <DependentUpon>SevenSegmentArray.cs</DependentUpon>
+    </Compile>
+    <Compile Include="03_LIBRARIES\05_YaskawaRobot\CYaskawaRobot.cs" />
+    <Compile Include="03_LIBRARIES\05_YaskawaRobot\YaskawaRobotDefines.cs" />
+    <Compile Include="03_LIBRARIES\11_RFID\CV640.cs" />
+    <Compile Include="03_LIBRARIES\08_FFU\CFfu.cs" />
+    <Compile Include="03_LIBRARIES\22_Excel\CExcel.cs" />
+    <Compile Include="03_LIBRARIES\23_Database\CDataBase.cs" />
+    <Compile Include="06_UTILITIES\Utility.cs" />
+    <Compile Include="04_DEFINITIONS\MachineDefines.cs" />
+    <Compile Include="04_DEFINITIONS\ReturnCodes.cs" />
+    <Compile Include="05_LANG\Language.Designer.cs" />
+    <Compile Include="06_UTILITIES\IniFile.cs" />
+    <Compile Include="06_UTILITIES\Log.cs" />
+    <Compile Include="06_UTILITIES\Win32.cs" />
+    <Compile Include="06_UTILITIES\WinFormUtils.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="01_FORMS\01_MAIN\01_FORM_MAIN.resx">
+      <DependentUpon>01_FORM_MAIN.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\02_FORM_JOBS.resx">
+      <DependentUpon>02_FORM_JOBS.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\06_FORM_SETUP.resx">
+      <DependentUpon>06_FORM_SETUP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\08_FORM_LOG.resx">
+      <DependentUpon>08_FORM_LOG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\07_FORM_SERVICE.resx">
+      <DependentUpon>07_FORM_SERVICE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\05_FORM_MANUAL.resx">
+      <DependentUpon>05_FORM_MANUAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\03_FORM_RECIPE.resx">
+      <DependentUpon>03_FORM_RECIPE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\01_INIT FORMS\02_FORM_RECOVERY.resx">
+      <DependentUpon>02_FORM_RECOVERY.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\02_JOBS_SUB\02_FORM_JOBS_MEASURE.lg-UG.resx">
+      <DependentUpon>02_FORM_JOBS_MEASURE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\02_JOBS_SUB\02_FORM_JOBS_MEASURE.resx">
+      <DependentUpon>02_FORM_JOBS_MEASURE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\02_JOBS_SUB\03_FORM_JOBS_SYSTEM.lg-UG.resx">
+      <DependentUpon>03_FORM_JOBS_SYSTEM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\02_JOBS_SUB\03_FORM_JOBS_SYSTEM.resx">
+      <DependentUpon>03_FORM_JOBS_SYSTEM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\02_JOBS_SUB\01_FORM_JOBS_MAIN.lg-UG.resx">
+      <DependentUpon>01_FORM_JOBS_MAIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\02_JOBS_SUB\01_FORM_JOBS_MAIN.resx">
+      <DependentUpon>01_FORM_JOBS_MAIN.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\03_RECIPE_SUB\02_FORM_RECIPE_AUTO.resx">
+      <DependentUpon>02_FORM_RECIPE_AUTO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\03_RECIPE_SUB\01_FORM_RECIPE_OTHER.resx">
+      <DependentUpon>01_FORM_RECIPE_OTHER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\04_SETUP_SUB\03_FORM_SETUP_GEM.resx">
+      <DependentUpon>03_FORM_SETUP_GEM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\04_SETUP_SUB\02_FORM_SETUP_CONNECT.resx">
+      <DependentUpon>02_FORM_SETUP_CONNECT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\04_SETUP_SUB\01_FORM_SETUP_SETTING.resx">
+      <DependentUpon>01_FORM_SETUP_SETTING.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\10_JOBS_MAIN_SUB\02_FORM_MEASURE_STATE.resx">
+      <DependentUpon>02_FORM_MEASURE_STATE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\10_JOBS_MAIN_SUB\01_FORM_MACHINE_STATE.resx">
+      <DependentUpon>01_FORM_MACHINE_STATE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\05_SERVICE_SUB\02_FORM_SERVICE_IO.resx">
+      <DependentUpon>02_FORM_SERVICE_IO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\11_MANUAL_SUB\01_FORM_MANUAL_MACHINE_STATE.resx">
+      <DependentUpon>01_FORM_MANUAL_MACHINE_STATE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\11_MANUAL_SUB\02_FORM_MANUAL_MEASURE_STATE.resx">
+      <DependentUpon>02_FORM_MANUAL_MEASURE_STATE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\05_GEM_MESSAGE_BOX.resx">
+      <DependentUpon>05_GEM_MESSAGE_BOX.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\04_INPUT_WAFER_DATA.resx">
+      <DependentUpon>04_INPUT_WAFER_DATA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\03_INPUT_VALUE.resx">
+      <DependentUpon>03_INPUT_VALUE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\02_GRAPH.resx">
+      <DependentUpon>02_GRAPH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\06_CHECK_WAFER_REPEAT.resx">
+      <DependentUpon>06_CHECK_WAFER_REPEAT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\10_LOGIN.resx">
+      <DependentUpon>10_LOGIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\05_SERVICE_SUB\01_FORM_SERVICE_MOTION.resx">
+      <DependentUpon>01_FORM_SERVICE_MOTION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\03_POPUP\01_MESSAGE_BOX.resx">
+      <DependentUpon>01_MESSAGE_BOX.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\12_SERVICE_MOTION_SERVO\01_FORM_SERVO.resx">
+      <DependentUpon>01_FORM_SERVO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\01_MAIN\04_FORM_DATA.resx">
+      <DependentUpon>04_FORM_DATA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="01_FORMS\02_SUB\01_INIT FORMS\01_FORM_INIT_MACHINE.resx">
+      <DependentUpon>01_FORM_INIT_MACHINE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_LIBRARIES\20_Graph\LineChart.resx">
+      <DependentUpon>LineChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03_LIBRARIES\20_Graph\RealChart.resx">
+      <DependentUpon>RealChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2%28x86 및 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="10_RESOURCES\01_GRAY_34.png" />
+    <Content Include="10_RESOURCES\01_GREEN_34.png" />
+    <Content Include="10_RESOURCES\01_RED_34.png" />
+    <Content Include="10_RESOURCES\box.png" />
+    <Content Include="10_RESOURCES\box_gray.png" />
+    <Content Include="10_RESOURCES\box_green.png" />
+    <Content Include="10_RESOURCES\box_red.png" />
+    <Content Include="10_RESOURCES\circle_gray.png" />
+    <Content Include="10_RESOURCES\circle_green.png" />
+    <Content Include="10_RESOURCES\circle_red.png" />
+    <Content Include="10_RESOURCES\icon_01.png" />
+    <Content Include="10_RESOURCES\icon_04.png" />
+    <Content Include="10_RESOURCES\icon_05.png" />
+    <Content Include="10_RESOURCES\icon_06.png" />
+    <Content Include="10_RESOURCES\icon_07.png" />
+    <Content Include="10_RESOURCES\icon_08.png" />
+    <Content Include="10_RESOURCES\icon_09.png" />
+    <Content Include="10_RESOURCES\icon_10.png" />
+    <Content Include="10_RESOURCES\icon_11.png" />
+    <Content Include="10_RESOURCES\icon_12.png" />
+    <Content Include="10_RESOURCES\icon_13.png" />
+    <Content Include="10_RESOURCES\icon_14.png" />
+    <Content Include="10_RESOURCES\icon_15.png" />
+    <Content Include="10_RESOURCES\icon_16.png" />
+    <Content Include="10_RESOURCES\img_01.png" />
+    <Content Include="10_RESOURCES\state_gray.png" />
+    <Content Include="10_RESOURCES\state_green.png" />
+    <Content Include="10_RESOURCES\state_red.png" />
+    <Content Include="10_RESOURCES\uMass_ST.ico" />
+    <Content Include="uMass_ST.ico" />
+    <None Include="10_RESOURCES\login_bg.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
